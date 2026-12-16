@@ -3,6 +3,7 @@ package com.codeflame.clinic.models;
 
 public class PatientRecord {
 
+    private int id;
     private int tokenNumber;
     private String patientName;
     private int age;
@@ -10,16 +11,21 @@ public class PatientRecord {
     private String symptoms;
     private String status;
 
-    public PatientRecord(int tokenNumber, String patientName,
+    public PatientRecord(int id, int tokenNumber, String patientName,
                          int age, String mobile,
                          String symptoms, String status) {
 
+        this.id = id;
         this.tokenNumber = tokenNumber;
         this.patientName = patientName;
         this.age = age;
         this.mobile = mobile;
         this.symptoms = symptoms;
         this.status = status;
+    }
+
+    public int getId() {
+        return id;
     }
 
     public int getTokenNumber() {
