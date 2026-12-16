@@ -8,6 +8,7 @@ target/
 *.db
 *.sqlite
 *.sqlite3
+data/
 
 # IDE files
 .idea/
